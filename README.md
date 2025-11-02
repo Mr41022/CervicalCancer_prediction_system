@@ -74,7 +74,7 @@ We welcome contributions to CERVX! Here's how you can help:
 
 ## 📞 Contact
 
-Email - [Kainaat0110@gmail.com]
-Project Link: [(https://github.com/kainaat0110/Cervical-cancer-prediction-system.git)]
+Email -rananavaremitali310@gmail.com
+Project Link: [(https://github.com/Mr41022/CervicalCancer-prediction-system.git)]
 
-Made by Kainaat Zaidi
+Made by Mitali Rananavare
